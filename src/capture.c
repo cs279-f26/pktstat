@@ -22,7 +22,7 @@ static void count(struct stats *st, unsigned sensor, unsigned type, unsigned len
     st->frames++;
     st->bytes += length;
     st->sensor_frames[sensor]++;
-    if (type > MAX_TYPES) {
+    if (type >= MAX_TYPES) {
         st->bad++;
         return;
     }
